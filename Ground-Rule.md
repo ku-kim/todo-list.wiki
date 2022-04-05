@@ -67,6 +67,7 @@ Closes #5
 - Issues Templates 생성 (.github 폴더)
 - 각 Issues에 소속 라벨과 내용 라벨 추가하여 사용 (e.g. BE팀의 Bug Issues라면 `BE` , `Bug` 라벨 추가)
 - Issues 생성 시 Projects와 연결
+- 소속 별 Milestones 생성 관리
 
 ## PR
 
