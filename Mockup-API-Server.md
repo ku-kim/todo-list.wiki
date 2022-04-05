@@ -26,6 +26,8 @@ Mockup API Server 란 말 그대로 가짜(모형)의 API 서버이다. 클라�
 | Node.js - express | - express를 활용한 node 서버 | - 위 기술들보다 비교적 더 오래걸림 <br> - js 기초 지식이 있어야 함 <br> - 외부 uri 사용하려면 배포를 따로해야함 |
 
 
+현재 상황에서 클라, 백엔드 팀 모두 js가 익숙하지 않고 손쉽게 사용하고 서버 URI를 제공해주는 postman을 사용하기로 결정했다.
+
 ### Postman을 활용한 Mockup API Server
 
 [구현한 Mockup API 문서](https://documenter.getpostman.com/view/20358957/UVyuRuZa)
