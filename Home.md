@@ -19,5 +19,5 @@ Welcome to the todo-list wiki!
 ---
 
 ### 회의록
-- [Day 1(20220404)](https://github.com/ku-kim/todo-list/wiki/20220404-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [Day 1 (20220404)](https://github.com/ku-kim/todo-list/wiki/20220404-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [Day 2 (20220405)](https://github.com/ku-kim/todo-list/wiki/20220405-%ED%9A%8C%EC%9D%98%EB%A1%9D)
