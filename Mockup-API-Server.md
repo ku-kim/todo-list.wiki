@@ -36,12 +36,12 @@ Mockup API Server 란 말 그대로 가짜(모형)의 API 서버이다. 클라�
 
 | 요청 | 기능 | 상태코드 |
 | --- | --- | --- |
-| `GET {{uri}}/api/todos` | 모든 Todo를 List 형태로 보낸다. | 200 |
-| `GET {{uri}}/api/todos/{id}` | 해당 id의 Todo 보낸다. | 200 |
-| `POST {{uri}}/api/todos` | 새로운 Todo를 생성한다. | 201 |
-| `DLELTE {{uri}}/api/todos/{id}` | 해당 id의 Todo를 삭제한다. | 204 |
-| `PATCH {{uri}}/api/todos/{id}` | 해당 id의 Todo를 업데이트한다. | 200 |
+| `GET /api/todos` | 모든 Todo를 List 형태로 보낸다. | 200 |
+| `GET /api/todos/{id}` | 해당 id의 Todo 보낸다. | 200 |
+| `POST /api/todos` | 새로운 Todo를 생성한다. | 201 |
+| `DLELTE /api/todos/{id}` | 해당 id의 Todo를 삭제한다. | 204 |
+| `PATCH /api/todos/{id}` | 해당 id의 Todo를 업데이트한다. | 200 |
 |  |  |  |
-| `GET {{uri}}/api/histories` | 모든 히스토리를 보내준다. | 200 |
+| `GET /api/histories` | 모든 히스토리를 보내준다. | 200 |
 
 ---
