@@ -25,3 +25,4 @@ Welcome to the todo-list wiki!
 - [Day 4 (20220407)](https://github.com/ku-kim/todo-list/wiki/20220407-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [Day 5 (20220408)](https://github.com/ku-kim/todo-list/wiki/20220408-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [Day 6 (20220411)](https://github.com/ku-kim/todo-list/wiki/20220411-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [Day 7 (20220412)](https://github.com/ku-kim/todo-list/wiki/20220412-%ED%9A%8C%EC%9D%98%EB%A1%9D)
